@@ -32,7 +32,7 @@ pluralizelisttitles = false
 [params]
   favicon = "/logo.png"
   image = "/logo.png"
-  description = "Security. Code. Homelab. Tech. Basketball. Photography. Life. — Personal blog by Carl Gaspar."
+  description = "Carl Gaspar — cybersecurity analyst and developer in the Philippines. Notes on security, homelab, and projects, plus basketball and life."
   author = "Carl Gaspar"
   [params.theme_config]
     back_home_text = ".."
