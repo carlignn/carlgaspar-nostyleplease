@@ -417,3 +417,9 @@ comments: true
 >
 >
 >-- Marcus Aurelius, quoted in [3-2-1: On refusing to give up, the refrains of nature, and making things fun](https://jamesclear.com/3-2-1/october-15-2026)
+
+- *10/19/26* - Ryan Serhant on becoming the person you want to be:
+>"Don't act like the person you used to be. Act like the person you're going to become."
+>
+>
+>-- Ryan Serhant, quoted in [Defeat is Psychological](https://fs.blog/brain-food/october-18-2026/)

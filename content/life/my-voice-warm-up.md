@@ -70,53 +70,64 @@ Slow and clear first, then faster. Clean beats fast. Short ones: say them 3 time
 33. [ ] Fill, feel.
 34. [ ] Look, Luke.
 
-### R / L
-35. [ ] Red lorry, yellow lorry.
-36. [ ] Red leather, yellow leather.
-37. [ ] Rubber baby buggy bumpers.
-38. [ ] Truly rural.
-39. [ ] Lesser leather never weathered wetter weather better.
-40. [ ] Eleven benevolent elephants.
+### R
+Tongue tip never touches. Start each one from a long "errr" if it won't come.
+
+35. [ ] Her car, four doors, more work.
+36. [ ] Red, right, road, run, really.
+37. [ ] Three free trees. Green grapes, brown bread.
+38. [ ] Rory's red rain jacket.
+39. [ ] Mirror, error, rarely, rural.
+40. [ ] Roberta ran rings around the Roman ruins.
+41. [ ] Really rarely, rural rivers run red.
+
+### L vs R
+42. [ ] Red lorry, yellow lorry.
+43. [ ] Red leather, yellow leather.
+44. [ ] Rubber baby buggy bumpers.
+45. [ ] Truly rural.
+46. [ ] Lesser leather never weathered wetter weather better.
+47. [ ] Eleven benevolent elephants.
 
 ### W / WH
-41. [ ] Which witch is which?
-42. [ ] How much wood would a woodchuck chuck if a woodchuck could chuck wood? He would chuck, he would, as much as he could, and chuck as much wood as a woodchuck would if a woodchuck could chuck wood.
-43. [ ] Whether the weather is cold, or whether the weather is hot, we'll weather the weather, whatever the weather, whether we like it or not.
+48. [ ] Which witch is which?
+49. [ ] How much wood would a woodchuck chuck if a woodchuck could chuck wood? He would chuck, he would, as much as he could, and chuck as much wood as a woodchuck would if a woodchuck could chuck wood.
+50. [ ] Whether the weather is cold, or whether the weather is hot, we'll weather the weather, whatever the weather, whether we like it or not.
 
 ### CH / J
-44. [ ] Cheap ship trip.
-45. [ ] How can a clam cram in a clean cream can?
-46. [ ] Chester Cheetah chews a chunk of cheap cheddar cheese.
-47. [ ] Judge Jerry jumbled the jelly jars.
+51. [ ] Cheap ship trip.
+52. [ ] How can a clam cram in a clean cream can?
+53. [ ] Chester Cheetah chews a chunk of cheap cheddar cheese.
+54. [ ] Judge Jerry jumbled the jelly jars.
 
 ### K / G
-48. [ ] Greek grapes.
-49. [ ] Good blood, bad blood.
-50. [ ] Crisp crusts crackle crunchily.
-51. [ ] Kitty caught the kitten in the kitchen.
+55. [ ] Greek grapes.
+56. [ ] Good blood, bad blood.
+57. [ ] Crisp crusts crackle crunchily.
+58. [ ] Kitty caught the kitten in the kitchen.
 
 ### NG
-52. [ ] Sing, singing, singer. Ring, ringing, ringer.
-53. [ ] Bring the long, strong string.
-54. [ ] Thing, think. Sing, sink. Rang, rank.
-55. [ ] The young singer is bringing a ringing song.
-56. [ ] Hanging, banging, clanging, swinging.
+59. [ ] Sing, singing, singer. Ring, ringing, ringer.
+60. [ ] Bring the long, strong string.
+61. [ ] Thing, think. Sing, sink. Rang, rank.
+62. [ ] The young singer is bringing a ringing song.
+63. [ ] Hanging, banging, clanging, swinging.
 
 ### Endings and final clusters
-57. [ ] Walked, talked, asked, helped.
-58. [ ] Needed, wanted, started, decided.
-59. [ ] Played, called, cleaned, arrived.
-60. [ ] Asks, desks, texts, guests.
-61. [ ] Sixth, sixths. Month, months. Clothes, cloths.
-62. [ ] He texts the facts to the guests.
-63. [ ] The lists exist, and the tests ended.
+64. [ ] Walked, talked, asked, helped.
+65. [ ] Needed, wanted, started, decided.
+66. [ ] Played, called, cleaned, arrived.
+67. [ ] Asks, desks, texts, guests.
+68. [ ] Sixth, sixths. Month, months. Clothes, cloths.
+69. [ ] He texts the facts to the guests.
+70. [ ] The lists exist, and the tests ended.
 
 ### Speed
-64. [ ] Unique New York, unique New York, you know you need unique New York.
-65. [ ] Toy boat.
-66. [ ] Irish wristwatch.
-67. [ ] Can you can a can as a canner can can a can?
-68. [ ] Brisk brave brigadiers brandished broad bright blades.
+71. [ ] Unique New York, unique New York, you know you need unique New York.
+72. [ ] Toy boat.
+73. [ ] Irish wristwatch.
+74. [ ] Can you can a can as a canner can can a can?
+75. [ ] Brisk brave brigadiers brandished broad bright blades.
 
 ## 3. Say it back (1 minute)
 
