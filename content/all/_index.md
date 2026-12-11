@@ -1,3 +1,3 @@
 ---
-title: "all posts"
+title: "All Posts"
 ---

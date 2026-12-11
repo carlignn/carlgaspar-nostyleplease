@@ -5,14 +5,21 @@
   <meta name="theme-color" content="#ffffff" media="(prefers-color-scheme: light)" />
   <meta name="theme-color" content="#1d1d1d" media="(prefers-color-scheme: dark)" />
 
+  {{- /* Homepage leads with the name; every other page ends with it */ -}}
+  {{- $pageTitle := .Title | default "Portfolio" -}}
+  {{- if and (eq .Section "now") .IsPage -}}
+    {{- /* /now archives share one title; tell them apart by date */ -}}
+    {{- $pageTitle = printf "%s, %s" .Title (.Date.Format "2006-01-02") -}}
+  {{- else if and (eq .Kind "section") (in (slice "life" "security" "homelab") .Section) -}}
+    {{- /* "Homelab" is both a section and a project post */ -}}
+    {{- $pageTitle = printf "%s Posts" .Title -}}
+  {{- end -}}
   <title>
-    {{ if and (not .IsHome) (eq .Title "") }}
-      {{ "Portfolio" }}
-    {{ else if not .IsHome }}
-      {{ .Title }}
-    {{ else }}
-      {{ $.Site.Title }}
-    {{ end }}
+    {{- if .IsHome -}}
+      {{ $.Site.Title }} — Security, Code & Homelab
+    {{- else -}}
+      {{ $pageTitle }} — {{ $.Site.Title }}
+    {{- end -}}
   </title>
 
   <!-- SEO Meta Tags -->
