@@ -5,9 +5,9 @@
                 {{ if eq $item.special "theme_toggle" }} <!-- If theme toggle -->
                     - <a href="{{ $item.url }}" onclick="toggleTheme(); return false;">{{ safeHTML $item.title }}</a> +
                 {{ else if eq $item.title "projects" }} <!-- If projects, append the GL link -->
-                    <a href="{{ $item.url }}">{{ safeHTML $item.title }}</a> < <a href="https://gasparlabs.com/">gl.</a>
+                    <a href="{{ $item.url }}"{{ with $item.aria_label }} aria-label="{{ . }}"{{ end }}>{{ safeHTML $item.title }}</a> < <a href="https://gasparlabs.com/">gl.</a>
                 {{ else }}
-                    <a href="{{ $item.url }}">{{ safeHTML $item.title }}</a>
+                    <a href="{{ $item.url }}"{{ with $item.aria_label }} aria-label="{{ . }}"{{ end }}>{{ safeHTML $item.title }}</a>
                 {{ end }}
             {{- else -}}
                 {{ if eq $item.title "info" }} <!-- If info, add the now link -->
@@ -23,7 +23,6 @@
                 {{ end }}
                 
             {{- end -}}
-        </li>
 
         {{- if $item.entries }}
             {{ partial "menu_item.html" (dict "context" . "collection" $item.entries) }}
@@ -39,5 +38,6 @@
                 "show_more_url" $item.post_list.show_more_url
                 ) -}}
         {{- end -}}
+        </li>
     {{- end -}}
 </ul>

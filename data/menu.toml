@@ -34,10 +34,12 @@ title = "posts by category"
   [[entries.entries]]
     title = "life"
     url = "life"
+    aria_label = "life posts"
 
   [[entries.entries]]
     title = "security"
     url = "security"
+    aria_label = "security posts"
 
     [entries.entries.post_list]
     limit = 2
@@ -49,6 +51,7 @@ title = "posts by category"
   [[entries.entries]]
     title = "homelab"
     url = "homelab"
+    aria_label = "homelab posts"
 
     [entries.entries.post_list]
     limit = 1
@@ -60,6 +63,7 @@ title = "posts by category"
   [[entries.entries]]
     title = "projects"
     url = "projects"
+    aria_label = "projects posts"
 
     [entries.entries.post_list]
     limit = 2
