@@ -1,5 +1,6 @@
 ---
 title: 'what is up'
+description: What Carl Gaspar is up to right now, from knee rehab and basketball to whatever else is going on.
 draft: false
 date: 2026-10-14T00:00:00+08:00
 tags:

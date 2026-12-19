@@ -1,5 +1,6 @@
 ---
 title: ''
+description: Cybersecurity analyst with 8+ years across GRC, third-party risk, vulnerability management, and incident response. Work history, skills, and resume.
 tags:
 comments: false
 ---

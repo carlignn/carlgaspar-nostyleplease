@@ -1,5 +1,6 @@
 ---
 title: carldss.com
+description: Custom basketball cards for leagues, with each player's information and stats.
 draft: false
 tags:
 comments: true
