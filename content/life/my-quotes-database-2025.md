@@ -1,11 +1,14 @@
 ---
 title: My Quotes Database 2025
+description: Quotes I saved in 2025 from James Clear, Shane Parrish, Linus Sebastian and others.
 draft: false
 date: 2025-01-01T00:00:00+08:00
 tags:
   - quotes
 comments: true
 ---
+
+*New quotes now live at [/quotes](/quotes). This page is kept as an archive.*
 
 - *Undated* - Linus Sebastian on accepting, stoism, it is what it is.
 >You can't win and you just have to be okay with it.

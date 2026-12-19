@@ -34,6 +34,7 @@ pluralizelisttitles = false
   image = "/logo.png"
   description = "Carl Gaspar — cybersecurity analyst and developer in the Philippines. Notes on security, homelab, and projects, plus basketball and life."
   author = "Carl Gaspar"
+  hide_from_all = ["quotes"] # sections left out of /all and the home page "all posts"
   [params.theme_config]
     back_home_text = ".."
     date_format = "2006-01-02"

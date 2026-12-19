@@ -273,6 +273,99 @@ export default defineConfig({
       },
       {
         format: "md",
+        label: "Quotes",
+        name: "quotes",
+        path: "content/quotes",
+        frontmatterFormat: "yaml",
+        match: {
+          include: "**/*",
+          exclude: "_index",
+        },
+        defaultItem: () => ({ draft: false, comments: true }),
+        ui: {
+          filename: {
+            readonly: false,
+            // "James Clear on success" -> james-clear-on-success. The filename is the URL, and
+            // giscus threads are keyed by URL, so renaming a published quote orphans its comments.
+            slugify: values => {
+              return `${values?.title ? values.title.toLowerCase().replace(/['’]/g, '').replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, '') : 'no-title'}`
+            },
+          },
+        },
+        fields: [
+          {
+            type: "string",
+            name: "title",
+            label: "title",
+            description: 'e.g. "James Clear on success". Sets the URL, so don\'t rename after publishing (comments are tied to the URL)',
+            required: true,
+          },
+          {
+            type: "datetime",
+            name: "date",
+            label: "date",
+            required: true,
+          },
+          {
+            type: "boolean",
+            name: "draft",
+            label: "draft",
+          },
+          {
+            type: "string",
+            name: "quote",
+            label: "quote",
+            description: "Markdown. Blank lines and lists work",
+            required: true,
+            ui: { component: "textarea" },
+          },
+          {
+            type: "string",
+            name: "author",
+            label: "author",
+          },
+          {
+            type: "string",
+            name: "source",
+            label: "source",
+            description: "Title of the newsletter issue, video, book...",
+          },
+          {
+            type: "string",
+            name: "source_url",
+            label: "source_url",
+          },
+          {
+            type: "string",
+            name: "via",
+            label: "via",
+            description: 'Blank -> "-- Author in Source". Or e.g. "quoted in", "quoted by Codie Sanchez on"',
+          },
+          {
+            type: "string",
+            name: "tags",
+            label: "tags",
+            list: true,
+            ui: {
+              component: 'tags',
+            },
+          },
+          {
+            type: "boolean",
+            name: "comments",
+            label: "comments",
+          },
+          {
+            type: "rich-text",
+            name: "body",
+            label: "my take",
+            description: "Optional comment, shown below the quote under a \"my take:\" label. Leave empty if there's none and the label won't show",
+            isBody: true,
+          },
+        ],
+      },
+      {
+        format: "md",
         label: "Search",
         name: "search_content",
         path: "content/search",

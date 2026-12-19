@@ -1,5 +1,6 @@
 ---
 title: My Quotes Database 2026
+description: Quotes I saved in 2026 from James Clear, Shane Parrish, Daniel Miessler and others.
 draft: false
 date: 2026-01-01T00:00:00+08:00
 tags:
@@ -7,6 +8,8 @@ tags:
   - quotes
 comments: true
 ---
+
+*New quotes now live at [/quotes](/quotes). This page is kept as an archive.*
 
 - *01/02/26* - Daniel Miessler's on how to solve problems.
 >High Agency

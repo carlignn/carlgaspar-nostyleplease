@@ -1,0 +1,19 @@
+{{- /* The quote and its credit line, built from a quotes page's front matter.
+       via blank       -> "-- Author in Source"
+       via "quoted in" -> "-- Author, quoted in Source" */ -}}
+{{- $credit := .Params.author | default "Unknown" | htmlEscape -}}
+{{- with .Params.source -}}
+    {{- $source := . | htmlEscape -}}
+    {{- with $.Params.source_url -}}
+        {{- $source = printf `<a href="%s">%s</a>` (. | htmlEscape) $source -}}
+    {{- end -}}
+    {{- with $.Params.via -}}
+        {{- $credit = printf "%s, %s %s" $credit (. | htmlEscape) $source -}}
+    {{- else -}}
+        {{- $credit = printf "%s in %s" $credit $source -}}
+    {{- end -}}
+{{- end -}}
+<blockquote>
+    {{ .RenderString (dict "display" "block") .Params.quote }}
+</blockquote>
+<p class="quote-credit">&ndash; {{ $credit | safeHTML }}</p>

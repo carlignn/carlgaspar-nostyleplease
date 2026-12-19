@@ -1,0 +1,22 @@
+{{ define "main" }}
+<div data-pagefind-ignore>
+{{ partial "back_link.html" .}}
+
+<h1>{{ .Title }}</h1>
+
+{{ .Content }}
+
+{{- /* Same markup as post_list.html, plus the quote under each title. The credit is on the quote's own page */ -}}
+<ul>
+    {{- range .RegularPages.ByDate.Reverse -}}
+    <li class="quote-entry">
+        <span>{{- (.Date | time.Format site.Params.theme_config.date_format) }}</span>
+        <a href="{{ .RelPermalink }}">{{ .Title | lower }}</a>
+        <blockquote>{{ .RenderString (dict "display" "block") .Params.quote }}</blockquote>
+    </li>
+    {{ end }}
+</ul>
+</div>
+
+{{ partial "comments.html" . }}
+{{ end }}

@@ -1,0 +1,37 @@
+{{ define "main" }}
+{{ partial "back_link.html" .}}
+
+<article data-pagefind-body>
+    <span data-pagefind-meta="date" style="display: none;">{{ .Date | time.Format "2006-01-02" }}</span>
+    <p class="post-meta">
+        <time datetime="{{ .Date }}">{{ .Date | time.Format site.Params.theme_config.date_format }}</time>
+    </p>
+
+    <div class="quote-page">
+        <h1 class="quote-title" data-pagefind-meta="title">{{ .Title }}</h1>
+        {{ partial "quote.html" . }}
+    </div>
+
+    <div data-pagefind-ignore>
+    {{ with .Params.tags }}
+        {{ $base := "tags/" | relURL }}
+        {{ $links := slice }}
+        {{ range . }}
+            {{ $links = $links | append (printf `<a href="%s%s">%s</a>` $base (urlize .) .) }}
+        {{ end }}
+        {{ if gt (len $links) 0 }}
+            <p style="font-size: 75%; margin-left: 4%;">tags: {{ delimit $links ", " | safeHTML }}</p>
+        {{ end }}
+    {{ end }}
+    </div>
+
+    {{ with .Content }}
+        <p class="quote-take" data-pagefind-ignore>my take:</p>
+        {{ . }}
+    {{ end }}
+
+    <p data-pagefind-ignore><a href="{{ "quotes/" | relURL }}">see all quotes...</a></p>
+</article>
+
+{{ partial "comments.html" . }}
+{{ end }}

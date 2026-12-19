@@ -9,7 +9,8 @@
         {{- if (eq .context.Kind "term") -}}
             {{- $posts = .context.Data.Pages -}}
 	{{- else -}}
-            {{- $posts = site.RegularPages }}
+            {{- /* Sections in hide_from_all (e.g. quotes) only show on their own page */ -}}
+            {{- $posts = where site.RegularPages "Section" "not in" (site.Params.hide_from_all | default slice) }}
 	{{- end -}}
     {{- end -}}
 {{- end -}}

@@ -24,9 +24,15 @@
 
   <!-- SEO Meta Tags -->
   {{- $desc := "" -}}
-  {{- with .Description -}}{{- $desc = . -}}
-  {{- else -}}{{- with .Summary -}}{{- $desc = (. | plainify | truncate 200) -}}
-  {{- else -}}{{- $desc = $.Site.Params.description -}}{{- end -}}{{- end -}}
+  {{- $isQuote := and (eq .Section "quotes") .IsPage -}}
+  {{- if $isQuote -}}
+    {{- /* Share previews show the quote itself, not the take below it */ -}}
+    {{- $quote := .Params.quote | markdownify | plainify | htmlUnescape | replaceRE `\s+` " " -}}
+    {{- $quote = trim $quote " \"“”" | truncate 180 -}}
+    {{- $desc = printf "“%s” — %s" $quote (.Params.author | default "Unknown") -}}
+  {{- else -}}{{- with .Description -}}{{- $desc = . -}}
+  {{- else -}}{{- with .Summary -}}{{- $desc = (. | plainify | htmlUnescape | truncate 200) -}}
+  {{- else -}}{{- $desc = $.Site.Params.description -}}{{- end -}}{{- end -}}{{- end -}}
   <meta name="description" content="{{ $desc | truncate 160 }}" />
   <meta name="author" content="{{ $.Site.Params.author }}" />
   {{ if .Draft }}<meta name="robots" content="noindex, nofollow" />{{ end }}
@@ -86,6 +92,24 @@
         ]
       }
     ]
+  }
+  </script>
+  {{ else if $isQuote }}
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Quotation",
+    "name": "{{ .Title }}",
+    "url": "{{ .Permalink }}",
+    "text": "{{ trim (.Params.quote | markdownify | plainify | htmlUnescape) " \n" }}",
+    "creator": { "@type": "Person", "name": "{{ .Params.author | default "Unknown" }}" },
+    {{ with .Params.source_url }}"isBasedOn": "{{ . }}",{{ end }}
+    "datePublished": "{{ .Date.Format "2006-01-02T15:04:05Z07:00" }}",
+    "author": {
+      "@type": "Person",
+      "name": "{{ $.Site.Params.author }}",
+      "url": "{{ $.Site.BaseURL }}"
+    }
   }
   </script>
   {{ else if .IsPage }}

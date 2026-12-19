@@ -7,9 +7,9 @@ tags:
 comments: true
 ---
 
-***
-
 Okay, so here's what's up.
+
+***
 
 It's been almost a year since the last one of these. The short version: my ACL is fine, the OTHER knee is the problem now, I'm back playing in the league where I'm also the commissioner.
 

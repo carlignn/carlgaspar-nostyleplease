@@ -129,6 +129,75 @@ blockquote {
   p { margin: 0; }
 }
 
+// Used in /quotes - the list and the single quote pages
+.quote-entry, .quote-page {
+  blockquote {
+    font-style: normal;
+    border: 0;
+    margin: 0.6rem 0;
+    padding: 0;
+
+    p + p, p + ul, ul + p { margin-top: 0.8rem; }
+  }
+
+  p { margin: 0; }
+}
+
+// List - same bullets as the other categories, just more room between entries
+.quote-entry {
+  margin-bottom: 2rem;
+
+  // "2026-10-19 " is 11 characters, so the quote starts right under the title
+  blockquote {
+    margin-left: 11ch;
+
+    @media (max-width: 600px) { margin-left: 0; }
+  }
+}
+
+// Single quote page - centered, big quote between the same dividers as hr
+//
+// Design note (2026-12-19): this is the only page with centered reading text.
+// Kept because it looks really good on short quotes, which get to be the eye catcher.
+// Downside: long quotes are harder to read centered, and it's not consistent with
+// the left-aligned pages. To switch to left, remove text-align: center below.
+.quote-page {
+  text-align: center;
+  margin-bottom: 2rem;
+
+  blockquote {
+    font-size: 1.4em;
+    margin: 1.5rem 0;
+
+    &:before, &:after {
+      content: '//////////';
+      display: block;
+      font-size: 1rem;
+      color: gray;
+    }
+    &:before { margin-bottom: 1.5rem; }
+    &:after { margin-top: 1.5rem; }
+
+    // centered bullets are hard to read
+    ul { display: inline-block; text-align: left; margin-bottom: 0; }
+  }
+}
+
+.quote-title {
+  font-size: 1rem;
+  font-weight: normal;
+  text-transform: lowercase;
+  opacity: 0.65;
+  margin: 1.5rem 0;
+}
+
+.quote-take {
+  opacity: 0.65;
+  margin-bottom: 0.3rem;
+
+  + p { margin-top: 0; }
+}
+
 img {
   max-width: 100%;
   display: block;
