@@ -8,6 +8,12 @@ export function archetypeFields() {
       description: 'Optional subtitle that shows below the title',
     },
     {
+      type: "string",
+      name: "description",
+      label: "description",
+      description: "Search and share preview text. Blank -> start of the post",
+    },
+    {
       type: "boolean",
       name: "draft",
       label: "draft",
@@ -22,11 +28,21 @@ export function archetypeFields() {
       type: 'string',
       name: 'tags',
       label: 'tags',
-      description: 'First value must be "all"',
       list: true,
       ui: {
         component: 'tags',
       },
+    },
+    {
+      type: "boolean",
+      name: "comments",
+      label: "comments",
+    },
+    {
+      type: "string",
+      name: "image",
+      label: "image",
+      description: "Share preview image, e.g. /images/projects/example.png. Blank -> site logo",
     },
     {
       type: "rich-text",

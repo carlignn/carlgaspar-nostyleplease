@@ -6,7 +6,6 @@ author: ""
 source: ""
 source_url: ""
 via: "" # Blank -> "Author in Source". Or e.g. "quoted in", "quoted by Codie Sanchez on"
-tags:
 comments: true
 quote: |
   Paste the quote here. Blank lines and lists work.
