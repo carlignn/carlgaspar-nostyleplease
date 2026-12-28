@@ -35,7 +35,7 @@
   {{- else -}}{{- $desc = $.Site.Params.description -}}{{- end -}}{{- end -}}{{- end -}}
   <meta name="description" content="{{ $desc | truncate 160 }}" />
   <meta name="author" content="{{ $.Site.Params.author }}" />
-  {{ if .Draft }}<meta name="robots" content="noindex, nofollow" />{{ end }}
+  {{ if or .Draft .Params.noindex }}<meta name="robots" content="noindex, nofollow" />{{ end }}
   <link rel="canonical" href="{{ .Permalink }}" />
   {{ range .AlternativeOutputFormats -}}
     {{ printf `<link rel="%s" type="%s" href="%s" title="%s" />` .Rel .MediaType.Type .Permalink $.Site.Title | safeHTML }}

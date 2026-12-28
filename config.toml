@@ -3,6 +3,9 @@ title = "Carl Gaspar"
 languageCode = "en"
 pluralizelisttitles = false
 
+[taxonomies]
+  tag = "tags" # no categories: the empty /categories/ page read as a soft 404
+
 [module]
   [module.hugoVersion]
     extended=true

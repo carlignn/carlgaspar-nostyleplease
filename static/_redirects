@@ -1,0 +1,30 @@
+# Permanent redirects for posts that moved. Netlify reads this file from public/.
+# Specific rules first: Netlify uses the first match.
+
+# /posts/ was split into /life/ and /security/ (2022-09, 2026-03)
+/posts/risk-assessment-and-management   /security/risk-assessment-and-management/   301
+/posts/threat-modeling-fundamentals     /security/threat-modeling-fundamentals/     301
+/posts/my-quotes-database               /quotes/                                    301
+/posts/*                                /life/:splat                                301
+
+# Quotes database became the /quotes section (2026-03)
+/life/my-quotes-database                /quotes/                                    301
+
+# Posts that moved between homelab and security (2025-08, 2025-09)
+/security/dns-record-types-primer       /homelab/dns-record-types-primer/           301
+/security/nslookup-primer               /homelab/nslookup-primer/                   301
+/homelab/hide-yourself-when-using-the-internet-with-proxychains   /security/hide-yourself-when-using-the-internet-with-proxychains/   301
+/homelab/incident-response-detection-and-analysis                 /security/incident-response-detection-and-analysis/                 301
+
+# carldss renamed to carldsscom (2025-10, 2025-11)
+/carldss/wknd-g-league-season-1         /carldsscom/wknd-basketball-g-league-s1/    301
+/carldss/wknd-basketball-g-league-s1    /carldsscom/wknd-basketball-g-league-s1/    301
+/carldss/*                              /carldsscom/                                301
+/carldss                                /carldsscom/                                301
+/carldsscom/carldsscom-socials          /carldsscom/                                301
+/projects/carldss-custom-playing-cards     /projects/carldsscom-custom-collectible-cards/   301
+/projects/carldss-custom-collectible-cards /projects/carldsscom-custom-collectible-cards/   301
+/projects/carldss                       /projects/personal-website/                 301
+
+# Old resume page folded into /portfolio/
+/portfolio/resume-2022-03-11            /portfolio/                                 301
